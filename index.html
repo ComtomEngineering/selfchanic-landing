@@ -178,6 +178,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </nav>
 
         <div class="flex items-center gap-gutter-sm">
+          <a href="https://app.selfchanic.comtom.engineering/login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Login</span>
+          </a>
           <a href="#pricing" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
             <span data-design-text-token="label-lg">Buy SelfChanic</span>
           </a>
@@ -328,6 +331,63 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
                 Choose oil change, repair, or inspection. Save oil and filter brands, every installed part, observations, and attached supply invoices.
               </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Diagnose Assistant Section -->
+      <section id="diagnose" class="max-w-[1120px] mx-auto px-gutter-lg py-section lg:py-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-mono text-mono-sm text-light-primary uppercase tracking-wider" data-design-text-token="mono-sm">AI Diagnose Assistant</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Troubleshoot symptoms and OBD2 fault codes faster
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              When a check-engine light or rough idle appears, SelfChanic&#39;s AI Diagnose Assistant combines your car&#39;s engine specs, stored diagnostic trouble codes, and past maintenance history to narrow down the real cause.
+            </p>
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-xs font-body text-body-md text-light-on-surface">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5" aria-hidden="true">psychology</span>
+                <span data-design-text-token="body-md">Explains raw OBD2 trouble codes in plain language with ranked causes</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5" aria-hidden="true">history</span>
+                <span data-design-text-token="body-md">Cross-references your past parts, spark plugs, and mechanic observations</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5" aria-hidden="true">checklist</span>
+                <span data-design-text-token="body-md">Suggests practical sensor and visual checks before you order parts</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-6">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">troubleshoot</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">AI Diagnose Assistant</h3>
+                </div>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-mono text-mono-sm" data-design-text-token="mono-sm">DTC P0171 · Bank 1 Lean</span>
+              </header>
+
+              <div class="px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+                2016 Subaru Outback 2.5i · 148,760 km · Note at 146,200 km: minor oil mist near PCV hose
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Recommended Troubleshooting Steps</span>
+                <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">1. Inspect PCV hose &amp; intake boot for vacuum leaks</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Your 146,200 km log noted oil mist near the PCV hose—a cracked hose or loose clamp pulls unmetered air after the MAF sensor.</span>
+                </div>
+                <div class="p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">2. Clean MAF sensor &amp; check live short-term fuel trim</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Use MAF-safe cleaner, then watch STFT at idle via ELM327 to confirm trims return near 0%.</span>
+                </div>
+              </div>
             </article>
           </div>
         </div>
